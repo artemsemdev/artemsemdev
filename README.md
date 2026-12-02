@@ -1,6 +1,4 @@
-# Artem Semenov
-
-**Staff Forward Deployed Engineer | Software Architect | GenAI**
+**Staff Software Engineer & Software Architect | C# / .NET, Microsoft Azure | AI Agents & RAG | LangChain, LangGraph, LangSmith | Forward Deployed Engineer**
 
 I’m a hands-on engineer and architect with 20+ years of experience building enterprise software. I work directly with customer teams to define the problem and what success looks like, prototype the solution, and take it through integration, security review, and deployment into the customer’s Azure environment. I use evaluations and production telemetry to improve the system after launch.
 
